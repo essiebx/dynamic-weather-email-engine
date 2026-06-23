@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Contextual Campaign Engine - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="dashboard-header">
+        <div class="header-container">
+            <h1>🌦️ Dynamic Contextual Campaign Engine</h1>
+            <span class="badge">Real-Time Open Automation Engine</span>
+        </div>
+    </header>
+
+    <main class="dashboard-container">
+        <section class="control-panel">
+            <h2>Campaign Configuration</h2>
+            <p class="panel-subtitle">Simulate customer context parameters to test dynamic image rendering thresholds at the open-event milestone.</p>
+            
+            <div class="control-group">
+                <label for="location-input">Target Recipient Location</label>
+                <input type="text" id="location-input" value="Nairobi" placeholder="e.g., London, New York">
+            </div>
+
+            <div class="control-group">
+                <label>Simulated Meteorological Context</label>
+                <div class="radio-card-grid">
+                    <label class="radio-card">
+                        <input type="radio" name="weather-toggle" value="sunny" checked>
+                        <div class="card-content">
+                            <span class="icon">☀️</span>
+                            <span class="label">Sunny / High Heat</span>
+                        </div>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="weather-toggle" value="rainy">
+                        <div class="card-content">
+                            <span class="icon">🌧️</span>
+                            <span class="label">Rainy / Storm Warning</span>
+                        </div>
+                    </label>
+                    <label class="radio-card">
+                        <input type="radio" name="weather-toggle" value="cloudy">
+                        <div class="card-content">
+                            <span class="icon">☁️</span>
+                            <span class="label">Cloudy / Overcast</span>
+                        </div>
+                    </label>
+                </div>
+            </div>
+
+            <div class="system-logs">
+                <h3>Automation Metadata Output</h3>
+                <div class="code-block">
+                    <p><strong>Image Request URL:</strong> <code id="log-url">Generating...</code></p>
+                    <p><strong>Target Segment Cache Strategy:</strong> <code>no-cache, no-store</code></p>
+                </div>
+            </div>
+        </section>
+
+        <section class="preview-panel">
+            <div class="preview-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="preview-title">Live In-Inbox Open Rendering Simulation</span>
+            </div>
+            
+            <div id="email-sandbox-wrapper">
+                </div>
+        </section>
+    </main>
+
+    <script src="dashboard.js"></script>
+</body>
+</html>
